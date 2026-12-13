@@ -1,6 +1,7 @@
 {
   "name": "@morozinc/opencode-youtube-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "license": "MIT",
   "description": "Manage multiple YouTube channels from OpenCode Desktop.",
   "repository": "git+https://github.com/ShiftHackZ/opencode-youtube-plugin.git",
   "publishConfig": {

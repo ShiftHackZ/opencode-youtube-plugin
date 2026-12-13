@@ -87,3 +87,7 @@ YouTube changes ask for approval with the channel alias, channel ID, and propose
 This plugin uses YouTube API Services. By using it, you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms). See the [Google Privacy Policy](https://policies.google.com/privacy).
 
 OpenCode stores aliases and channel IDs locally, and keeps Google OAuth credentials in its credential store. The plugin contacts Google and YouTube to authorize and carry out requested actions, including uploads. It has no separate data service or analytics cache. Tool inputs and results are part of the OpenCode session, so they can be sent to the selected AI provider and retained in OpenCode history. Delete the session to remove its local tool history. You can disconnect a channel in OpenCode, remove its alias and ID, and revoke access in [Google Account settings](https://myaccount.google.com/permissions). Contact the developer through [Moroz Inc.](https://moroz.cc).
+
+## License
+
+[MIT License](LICENSE). Developed by [Moroz Inc.](https://moroz.cc).

@@ -1,0 +1,40 @@
+{
+  "name": "@morozinc/opencode-youtube-plugin",
+  "version": "0.1.0",
+  "description": "Manage multiple YouTube channels from OpenCode Desktop.",
+  "repository": "git+https://github.com/ShiftHackZ/opencode-youtube-plugin.git",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs",
+    "./rpc": "./src/rpc.ts"
+  },
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "check": "tsc --noEmit",
+    "prepack": "npm run check && npm run build"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.5.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "^3.0.0",
+    "solid-js": "^1.9.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

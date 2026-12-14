@@ -13,6 +13,7 @@ import {
   refreshGoogle,
   revokeGoogle,
 } from "./oauth.js";
+import { registerPlaylists } from "./playlists.js";
 import { registerPosts } from "./posts.js";
 import {
   accountList,
@@ -248,6 +249,7 @@ export default Plugin.define({
         };
         registerChannel(add);
         registerVideos(add);
+        registerPlaylists(add);
         registerCaptions(add);
         registerPosts(add);
         registerComments(add);
@@ -265,6 +267,7 @@ export default Plugin.define({
             "Only change YouTube data when explicitly requested. Show the exact proposed changes. After an uncertain or timed-out write, check YouTube before retrying.",
             "For YouTube SEO, use channel search terms as evidence, suggest relevant metadata, and use real caption cues or user-provided timestamps for chapters. Never invent timecodes, traffic, or rankings.",
             "Reports are read-only. Use Studio links for unsupported features, including avatar and profile link edits. Community Posts and their comments require an approved Google Cloud pilot project.",
+            "The public API does not expose the official series setting, end screens, or info cards. For an official series, link to the playlist (https://www.youtube.com/playlist?list=PLAYLIST_ID) and its playlist settings. For end screens and cards, link to the video's Studio page (https://studio.youtube.com/video/VIDEO_ID/edit) and point to Editor. Description links can be updated with update_video.",
           ].join("\n"),
         });
       });

@@ -4,14 +4,14 @@ Connect multiple YouTube channels in OpenCode Desktop. Each alias is pinned to a
 
 ## 1. Install the plugin
 
-Requires [OpenCode Desktop V2](https://opencode.ai/docs/#desktop) (built against 2.5.1).
+Requires [OpenCode Desktop V2](https://opencode.ai/docs/#desktop) 2.6.4. Enable **YouTube** when prompted. Its Rune settings use `server-write` for channel RPCs, Google sign-in and OpenCode credential management.
 
 ### From npm
 
 Install [the npm package](https://www.npmjs.com/package/@morozinc/opencode-youtube-plugin) into OpenCode:
 
 ```sh
-opencode plugin add @morozinc/opencode-youtube-plugin
+opencode plugin add @morozinc/opencode-youtube-plugin@0.2.0
 ```
 
 ### From source
@@ -61,7 +61,7 @@ The plugin uses your Google OAuth client. Create one Google Cloud project for th
 
 If sign-in shows **403 `accessNotConfigured`** or **`SERVICE_DISABLED`**, make sure YouTube Data API v3 is enabled in the project that owns your OAuth client. If only reports fail, check YouTube Analytics API in the same project. After enabling an API, give Google a few minutes to apply the change, then retry.
 
-**Disable** blocks tool access while keeping authorization. **Disconnect** revokes the saved credential, and **Remove** deletes the alias and channel ID. You can also [revoke access in Google](https://myaccount.google.com/permissions). Google may revoke related grants to the same OAuth project, so check other affected connections if they start requiring sign-in.
+Under **Manage**, **Disable** blocks tool access while keeping authorization. Select **Disconnect** to revoke the saved credential before choosing **Remove** to delete the alias and channel ID. You can also [revoke access in Google](https://myaccount.google.com/permissions). Google may revoke related grants to the same OAuth project, so check other affected connections if they start requiring sign-in.
 
 ## What the tools support
 
